@@ -1,54 +1,172 @@
 {
   "DATA": {
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rock%20Band%204%20Expansion%20Pack%201.pkg": {
-      "title_id": "CUSA02084",
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-DLC.pkg": {
+      "title_id": "CUSA57547",
       "region": "USA",
-      "name": "Rock Band™ Expansion Pack 1",
-      "version": "",
-      "release": "11-15-2013",
-      "size": 20590559232,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02084.png"
+      "name": "Call of Duty®: Black Ops: - Season Pass",
+      "version": "01.00",
+      "size": 1507328,
+      "download_source": "huggingface"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rock%20Band%204%20Expansion%20Pack%202.pkg": {
-      "title_id": "CUSA02084",
-      "region": "USA",
-      "name": "Rock Band™ Expansion Pack 2",
-      "version": "",
-      "release": "11-15-2013",
-      "size": 20640694272,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02084.png"
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_Awakening_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - Awakening DLC",
+      "version": "01.00",
+      "size": 1572864,
+      "download_source": "huggingface"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rock%20Band%204%20Expansion%20Pack%203.pkg": {
-      "title_id": "CUSA02084",
-      "region": "USA",
-      "name": "Rock Band™ Expansion Pack 3",
-      "version": "",
-      "release": "11-15-2013",
-      "size": 20640956416,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02084.png"
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_Descent_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - Descent DLC",
+      "version": "01.00",
+      "size": 8919121920,
+      "download_source": "huggingface"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rock%20Band%204%20Expansion%20Pack%204.pkg": {
-      "title_id": "CUSA02084",
-      "region": "USA",
-      "name": "Rock Band™ Expansion Pack 4",
-      "version": "",
-      "release": "11-15-2013",
-      "size": 20620115968,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02084.png"
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_Eclipse_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - Eclipse DLC",
+      "version": "01.00",
+      "size": 7820083200,
+      "download_source": "huggingface"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/TowerFall%20Dark%20World%20Expansion.pkg": {
-      "title_id": "CUSA00466",
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_Salvation_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - Salvation DLC",
+      "version": "01.00",
+      "size": 13582270464,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_The_Giant_Zombies_Bonus_Map_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - The Giant Zombies Bonus Map",
+      "version": "01.00",
+      "size": 1747451904,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call_of_Duty_Black_Ops_III_Zombies_Chronicles_DLC-CUSA02624.pkg": {
+      "title_id": "CUSA02624",
+      "region": "EUR",
+      "name": "Call of Duty®: Black Ops III - Zombies Chronicles",
+      "version": "01.00",
+      "size": 16814899200,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-ADDCONTENT000030-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - ADDCONTENT000030",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-ADDCONTENT000031-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - ADDCONTENT000031",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-ADDCONTENT000032-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - ADDCONTENT000032",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-ADDCONTENT000034-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - ADDCONTENT000034",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-ADDCONTENT000035-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - ADDCONTENT000035",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-P5RDLCBUNDLE0001-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - P5RDLCBUNDLE0001",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-P5RDLCBUNDLE0002-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - P5RDLCBUNDLE0002",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-P5RDLCBUNDLE0003-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - P5RDLCBUNDLE0003",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-P5RDLCBUNDLE0004-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - P5RDLCBUNDLE0004",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/EP0177-CUSA17419_00-PERSONA5RDLCPACK-A0000-V0100.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal - PERSONA5RDLCPACK",
+      "version": "01.00",
+      "size": 131072,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.MoBW.CUSA28986.DLC.20th.Anniversary.Digital.Artbook-Whitehawkx.pkg": {
+      "title_id": "CUSA28986",
       "region": "USA",
-      "name": "TowerFall Dark World Expansion",
-      "version": "",
-      "release": "11-15-2013",
-      "size": 1048576,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00466.png"
+      "name": "20th Anniversary Digital Artbook",
+      "version": "01.00",
+      "size": 3739680768,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.MoBW.CUSA28986.DLC.Past.Protagonists.Costume.Set-Whitehawkx.pkg": {
+      "title_id": "CUSA28986",
+      "region": "USA",
+      "name": "Past Protagonists Costume Set",
+      "version": "01.00",
+      "size": 245170176,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.MoBW.CUSA28986.DLC.Yuri.Exclusive.Costume.Ryza.Outfit.Ryza.Hat-Whitehawkx.pkg": {
+      "title_id": "CUSA28986",
+      "region": "USA",
+      "name": "Yuri Exclusive Costume: Ryza Outfit, Ryza Hat",
+      "version": "01.00",
+      "size": 48234496,
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.MoBW.CUSA28986.DLC.Yuri.Miu.Ren.Exclusive.Costume.Camera.Obscura.Hat.Witchs.Hat-Whitehawkx.pkg": {
+      "title_id": "CUSA28986",
+      "region": "USA",
+      "name": "Yuri/Miu/Ren Exclusive Costume: Camera Obscura Hat & Yuri/Miu Exclusive Costume:  Witch's Hat",
+      "version": "01.00",
+      "size": 49479680,
+      "download_source": "huggingface"
     }
   }
 }

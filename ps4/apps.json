@@ -1,3 +1,22 @@
 {
-  "DATA": {}
+  "DATA": {
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Netflix.pkg": {
+      "title_id": "CUSA00127",
+      "region": "EUR",
+      "name": "Netflix",
+      "version": "01.00",
+      "size": 64028672,
+      "download_source": "huggingface",
+      "min_fw": "8.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Youtube.pkg": {
+      "title_id": "CUSA01015",
+      "region": "USA",
+      "name": "YouTube",
+      "version": "02.32",
+      "size": 151650304,
+      "download_source": "huggingface",
+      "min_fw": "5.05"
+    }
+  }
 }

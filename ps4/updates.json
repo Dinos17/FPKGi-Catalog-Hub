@@ -1,3 +1,76 @@
 {
-  "DATA": {}
+  "DATA": {
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-Fix-1.08.pkg": {
+      "title_id": "CUSA57547",
+      "region": "USA",
+      "name": "Call of Duty®: Black Ops",
+      "version": "01.08",
+      "size": 43646976,
+      "download_source": "huggingface",
+      "min_fw": "5.05"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-II-Fix-1.08.pkg": {
+      "title_id": "CUSA57548",
+      "region": "USA",
+      "name": "Call of Duty®: Black Ops II",
+      "version": "01.10",
+      "size": 56360960,
+      "download_source": "huggingface",
+      "min_fw": "5.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call-of-Duty-Black-Ops-III-Update-1.33.pkg": {
+      "title_id": "CUSA02290",
+      "region": "USA",
+      "name": "Call of Duty®: Black Ops III",
+      "version": "01.33",
+      "size": 26628587520,
+      "download_source": "huggingface",
+      "min_fw": "4.00"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Call.of.Duty.Ghosts-CUSA00018-USA-Update-v1.21-%285.05%2B%29-PS4.pkg": {
+      "title_id": "CUSA00018",
+      "region": "USA",
+      "name": "Call of Duty® Ghosts",
+      "version": "01.21",
+      "size": 2604597248,
+      "download_source": "huggingface",
+      "min_fw": "4.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.Maiden.of.Black.Water-CUSA28986-USA-Update-v1.04-%288.50%2B%29-PS4.pkg": {
+      "title_id": "CUSA28986",
+      "region": "USA",
+      "name": "FATAL FRAME: Maiden of Black Water",
+      "version": "01.04",
+      "size": 141361152,
+      "download_source": "huggingface",
+      "min_fw": "8.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Fatal.Frame.Mask.of.The.Lunar.Eclipse-CUSA36876-ASIA-v1.04-%5BFix%205.05-9.00%5D-PS4.pkg": {
+      "title_id": "CUSA36876",
+      "region": "ASIA",
+      "name": "零 ～月蝕的假面～",
+      "version": "01.04",
+      "size": 1282211840,
+      "download_source": "huggingface",
+      "min_fw": "9.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Hollow-Knight-Voidheart-Update-v1.02-%285.50%2B%29-PS4.pkg": {
+      "title_id": "CUSA13632",
+      "region": "USA",
+      "name": "Hollow Knight",
+      "version": "01.02",
+      "size": 1237450752,
+      "download_source": "huggingface",
+      "min_fw": "5.50"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Persona.5.Royal-CUSA17419-EUR-Update-1.02-%286.72%2B%29-PS4.pkg": {
+      "title_id": "CUSA17419",
+      "region": "EUR",
+      "name": "Persona 5 Royal",
+      "version": "01.02",
+      "size": 874315776,
+      "download_source": "huggingface",
+      "min_fw": "6.50"
+    }
+  }
 }

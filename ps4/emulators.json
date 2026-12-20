@@ -1,3 +1,13 @@
 {
-  "DATA": {}
+  "DATA": {
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/mGBA-Emulator-PS4.pkg": {
+      "title_id": "ZZZZ00002",
+      "region": "USA",
+      "name": "mGBA",
+      "version": "01.00",
+      "size": 7798784,
+      "download_source": "huggingface",
+      "min_fw": "5.00"
+    }
+  }
 }
