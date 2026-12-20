@@ -190,16 +190,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA08956.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-a/Attack%20on%20Titan%20-%20[US]%20[EN]%20[1.00].pkg": {
-      "title_id": "CUSA03804",
-      "region": "USA",
-      "name": "Attack on Titan",
-      "version": "01.00",
-      "release": "11-15-2013",
-      "size": 13694533632,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03804.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-b/BALAN%20WONDERWORLD%20-%20[EU]%20[EN]%20[1.01].pkg": {
       "title_id": "CUSA24813",
       "region": "EUR",
@@ -1409,16 +1399,6 @@
       "size": 11774132224,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA42649.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-d/Divinity%20Original%20Sin%20-%20[EU]%20[EN]%20[1.08].pkg": {
-      "title_id": "CUSA02762",
-      "region": "EUR",
-      "name": "Divinity: Original Sin",
-      "version": "01.08",
-      "release": "11-15-2013",
-      "size": 8355905536,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02762.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-d/Divinity%20Original%20Sin%202%20-%20[EU]%20[EN]%20[1.15].pkg": {
       "title_id": "CUSA11898",
@@ -2659,56 +2639,6 @@
       "size": 834011136,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03047.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-i/INSIDE%20-%20[EU]%20[EN]%20[1.01].pkg": {
-      "title_id": "CUSA02754",
-      "region": "EUR",
-      "name": "INSIDE",
-      "version": "01.01",
-      "release": "11-15-2013",
-      "size": 1181286400,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02754.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-i/Injustice%202%20-%20[EU]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA10688",
-      "region": "EUR",
-      "name": "Injustice 2",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 27393654784,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA10688.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-i/Inscryption%20-%20[EU]%20[EN]%20[1.02].pkg": {
-      "title_id": "CUSA32884",
-      "region": "EUR",
-      "name": "Inscryption",
-      "version": "01.02",
-      "release": "11-15-2013",
-      "size": 2387148800,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA32884.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-i/Inside%20My%20Radio%20-%20[US]%20[EN]%20[1.00].pkg": {
-      "title_id": "CUSA03871",
-      "region": "USA",
-      "name": "Inside My Radio",
-      "version": "01.00",
-      "release": "11-15-2013",
-      "size": 961937408,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03871.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-i/It%20Takes%20Two%20-%20[EU]%20[EN]%20[1.03].pkg": {
-      "title_id": "CUSA16746",
-      "region": "EUR",
-      "name": "It Takes Two",
-      "version": "01.03",
-      "release": "11-15-2013",
-      "size": 36243636224,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA16746.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-i/inFAMOUS%20First%20Light%20-%20[US]%20[EN]%20[1.04].pkg": {
       "title_id": "CUSA00575",
@@ -5230,16 +5160,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA09473.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/RESIDENT%20EVIL%20REVELATIONS%20-%20[EU]%20[EN]%20[1.00].pkg": {
-      "title_id": "CUSA06212",
-      "region": "EUR",
-      "name": "RESIDENT EVIL REVELATIONS",
-      "version": "01.00",
-      "release": "11-15-2013",
-      "size": 16283336704,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06212.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-r/RESIDENT%20EVIL%20REVELATIONS%202%20-%20[US]%20[EN]%20[1.05].pkg": {
       "title_id": "CUSA00924",
       "region": "USA",
@@ -5249,66 +5169,6 @@
       "size": 23306436608,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00924.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/ROLLERDROME%20-%20[EU]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA34254",
-      "region": "EUR",
-      "name": "ROLLERDROME",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 1287585792,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA34254.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rabbids%20Party%20of%20Legends%20-%20[EU]%20[EN]%20[1.01].pkg": {
-      "title_id": "CUSA27236",
-      "region": "EUR",
-      "name": "Rabbids Party of Legends",
-      "version": "01.01",
-      "release": "11-15-2013",
-      "size": 4746575872,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA27236.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rain%20World%20-%20[US]%20[EN]%20[1.12].pkg": {
-      "title_id": "CUSA04196",
-      "region": "USA",
-      "name": "Rain World",
-      "version": "01.12",
-      "release": "11-15-2013",
-      "size": 4174774272,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA04196.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Ravenswatch%20-%20[EU]%20[EN]%20[1.03].pkg": {
-      "title_id": "CUSA46987",
-      "region": "EUR",
-      "name": "Ravenswatch",
-      "version": "01.03",
-      "release": "11-15-2013",
-      "size": 1737031680,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA46987.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rayman%20Legends%20-%20[EU]%20[EN]%20[1.00].pkg": {
-      "title_id": "CUSA00031",
-      "region": "EUR",
-      "name": "Rayman® Legends",
-      "version": "01.00",
-      "release": "11-15-2013",
-      "size": 8298102784,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00031.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Red%20Dead%20Redemption%20-%20[EU]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA36843",
-      "region": "EUR",
-      "name": "Red Dead Redemption",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 9692643328,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA36843.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-r/Red%20Dead%20Redemption%202%20-%20[EU]%20[EN]%20[1.13]%20[SP].pkg": {
       "title_id": "CUSA08519",
@@ -5340,16 +5200,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA09598.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Redout%202%20-%20[US]%20[EN]%20[1.06].pkg": {
-      "title_id": "CUSA31411",
-      "region": "USA",
-      "name": "Redout 2",
-      "version": "01.06",
-      "release": "11-15-2013",
-      "size": 10670440448,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA31411.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-r/Resident%20Evil%204%20-%20[EU]%20[EN]%20[1.11].pkg": {
       "title_id": "CUSA33388",
       "region": "EUR",
@@ -5360,16 +5210,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA33388.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Resident%20Evil%20Origins%20Collection%20-%20[US]%20[EN]%20[1.01].pkg": {
-      "title_id": "CUSA03178",
-      "region": "USA",
-      "name": "Resident Evil Origins Collection",
-      "version": "01.01",
-      "release": "11-15-2013",
-      "size": 21456420864,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03178.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-r/Resident%20Evil%20Village%20-%20[US]%20[EN]%20[1.12].pkg": {
       "title_id": "CUSA18017",
       "region": "USA",
@@ -5379,46 +5219,6 @@
       "size": 36089954304,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA18017.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Return%20of%20the%20Obra%20Dinn%20-%20[EU]%20[EN]%20[1.01].pkg": {
-      "title_id": "CUSA16799",
-      "region": "EUR",
-      "name": "Return of the Obra Dinn",
-      "version": "01.01",
-      "release": "11-15-2013",
-      "size": 911343616,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA16799.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Revenge%20of%20the%20Savage%20Planet%20-%20[US]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA52222",
-      "region": "USA",
-      "name": "Revenge of the Savage Planet",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 6329401344,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA52222.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/Rez%20Infinite%20-%20[US]%20[EN]%20[1.06].pkg": {
-      "title_id": "CUSA05868",
-      "region": "USA",
-      "name": "Rez Infinite",
-      "version": "01.06",
-      "release": "11-15-2013",
-      "size": 478740480,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA05868.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-r/RiME%20-%20[EU]%20[EN]%20[1.00].pkg": {
-      "title_id": "CUSA06360",
-      "region": "EUR",
-      "name": "RiME",
-      "version": "01.00",
-      "release": "11-15-2013",
-      "size": 4224319488,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06360.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-r/Ride%204%20-%20[US]%20[EN]%20[1.34].pkg": {
       "title_id": "CUSA20488",
@@ -5639,16 +5439,6 @@
       "size": 213385216,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01994.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-s/STREET%20FIGHTER%20IV%20-%20[EU]%20[EN]%20[1.07].pkg": {
-      "title_id": "CUSA01839",
-      "region": "EUR",
-      "name": "STREET FIGHTER IV",
-      "version": "01.07",
-      "release": "11-15-2013",
-      "size": 8547663872,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01839.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-s/STREET%20FIGHTER%20V%20-%20[EU]%20[EN]%20[3.10].pkg": {
       "title_id": "CUSA01222",
@@ -6220,16 +6010,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA43932.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-s/Stardew%20Valley%20-%20[US]%20[EN]%20[1.62].pkg": {
-      "title_id": "CUSA06840",
-      "region": "USA",
-      "name": "Stardew Valley",
-      "version": "01.62",
-      "release": "11-15-2013",
-      "size": 358088704,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06840.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-s/Stellaris%20-%20[EU]%20[EN]%20[6.00].pkg": {
       "title_id": "CUSA07254",
       "region": "EUR",
@@ -6299,16 +6079,6 @@
       "size": 7644381184,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA16237.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-s/Subnautica%20-%20[US]%20[EN]%20[1.21].pkg": {
-      "title_id": "CUSA13529",
-      "region": "USA",
-      "name": "Subnautica",
-      "version": "01.21",
-      "release": "11-15-2013",
-      "size": 2905407488,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13529.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-s/Subnautica%20Below%20Zero%20-%20[US]%20[EN]%20[1.21].pkg": {
       "title_id": "CUSA18065",
@@ -6419,46 +6189,6 @@
       "size": 1599275008,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA11366.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Taiko%20No%20Tatsujin%20-%20Drum%20Session%20-%20[JP]%20[EN]%20[1.28].pkg": {
-      "title_id": "CUSA07515",
-      "region": "JAP",
-      "name": "Taiko No Tatsujin – Drum Session",
-      "version": "01.28",
-      "release": "11-15-2013",
-      "size": 1552482304,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA07515.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Tales%20from%20the%20Borderlands%20-%20[US]%20[EN]%20[1.07].pkg": {
-      "title_id": "CUSA00870",
-      "region": "USA",
-      "name": "Tales from the Borderlands",
-      "version": "01.07",
-      "release": "11-15-2013",
-      "size": 9244311552,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00870.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Tearaway%20Unfolded%20-%20[EU]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA00562",
-      "region": "EUR",
-      "name": "Tearaway™ Unfolded",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 6738477056,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00562.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Teenage%20Mutant%20Ninja%20Turtles%20Shredder's%20Revenge%20-%20[US]%20[EN]%20[1.10].pkg": {
-      "title_id": "CUSA30991",
-      "region": "USA",
-      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
-      "version": "01.10",
-      "release": "11-15-2013",
-      "size": 803274752,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA30991.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-t/Telling%20Lies%20-%20[EU]%20[EN]%20[1.00].pkg": {
       "title_id": "CUSA16927",
@@ -6800,16 +6530,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA12172.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/The%20Occupation%20-%20[EU]%20[EN]%20[1.08].pkg": {
-      "title_id": "CUSA13141",
-      "region": "EUR",
-      "name": "The Occupation",
-      "version": "01.08",
-      "release": "11-15-2013",
-      "size": 6587613184,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13141.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-t/The%20Order%201886%20-%20[EU]%20[EN]%20[1.03].pkg": {
       "title_id": "CUSA00076",
       "region": "EUR",
@@ -6920,16 +6640,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA12567.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/The%20Talos%20Principle%20-%20[EU]%20[EN]%20[1.01].pkg": {
-      "title_id": "CUSA01256",
-      "region": "EUR",
-      "name": "The Talos Principle",
-      "version": "01.01",
-      "release": "11-15-2013",
-      "size": 4788846592,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01256.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-t/The%20Touryst%20-%20[US]%20[EN]%20[1.02].pkg": {
       "title_id": "CUSA27266",
       "region": "USA",
@@ -7010,16 +6720,6 @@
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01009.png"
     },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Thief%20-%20[US]%20[EN]%20[1.02].pkg": {
-      "title_id": "CUSA00252",
-      "region": "USA",
-      "name": "Thief",
-      "version": "01.02",
-      "release": "11-15-2013",
-      "size": 19240648704,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00252.png"
-    },
     "https://archive.org/download/ps4-fpkg-collection-english-t/Thimbleweed%20Park%20-%20[US]%20[EN]%20[1.04].pkg": {
       "title_id": "CUSA08960",
       "region": "USA",
@@ -7069,16 +6769,6 @@
       "size": 316145664,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00909.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Thronebreaker%20The%20Witcher%20Tales%20-%20[EU]%20[EN]%20[1.04].pkg": {
-      "title_id": "CUSA13478",
-      "region": "EUR",
-      "name": "Thronebreaker: The Witcher Tales",
-      "version": "01.04",
-      "release": "11-15-2013",
-      "size": 12965969920,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13478.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-t/Thumper%20-%20[US]%20[EN]%20[1.06].pkg": {
       "title_id": "CUSA03559",
@@ -7189,26 +6879,6 @@
       "size": 1450967040,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA45299.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Tooth%20and%20Tail%20-%20[EU]%20[EN]%20[1.71].pkg": {
-      "title_id": "CUSA07917",
-      "region": "EUR",
-      "name": "Tooth and Tail",
-      "version": "01.71",
-      "release": "11-15-2013",
-      "size": 429457408,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA07917.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/TopSpin%202K25%20-%20[EU]%20[EN]%20[1.07].pkg": {
-      "title_id": "CUSA32748",
-      "region": "EUR",
-      "name": "TopSpin 2K25",
-      "version": "01.07",
-      "release": "11-15-2013",
-      "size": 19451346944,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA32748.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-t/TowerFall%20Ascension%20-%20[US]%20[EN]%20[1.03].pkg": {
       "title_id": "CUSA00466",
@@ -7409,16 +7079,6 @@
       "size": 6902710272,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA08154.png"
-    },
-    "https://archive.org/download/ps4-fpkg-collection-english-t/Trover%20Saves%20the%20Universe%20-%20[EU]%20[EN]%20[1.07].pkg": {
-      "title_id": "CUSA11065",
-      "region": "EUR",
-      "name": "Trover Saves the Universe",
-      "version": "01.07",
-      "release": "11-15-2013",
-      "size": 10497556480,
-      "min_fw": "9.00",
-      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA11065.png"
     },
     "https://archive.org/download/ps4-fpkg-collection-english-t/Tunic%20-%20[US]%20[EN]%20[1.01].pkg": {
       "title_id": "CUSA26967",
@@ -8738,6 +8398,380 @@
       "size": 9105637376,
       "min_fw": "9.00",
       "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA40994.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_437a4affb9c56f90ab06988946ecb105/TopSpin%202K25%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.07%5D.pkg": {
+      "title_id": "CUSA32748",
+      "region": "EUR",
+      "name": "TopSpin 2K25",
+      "version": "01.07",
+      "release": "11-15-2013",
+      "size": 19451346944,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA32748.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_0243985a356cece176f05daf7c41c722/Thronebreaker%20The%20Witcher%20Tales%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
+      "title_id": "CUSA13478",
+      "region": "EUR",
+      "name": "Thronebreaker: The Witcher Tales",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 12965969920,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13478.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_b03815e6271d55229ed79b6577f7728f/Trover%20Saves%20the%20Universe%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.07%5D.pkg": {
+      "title_id": "CUSA11065",
+      "region": "EUR",
+      "name": "Trover Saves the Universe",
+      "version": "01.07",
+      "release": "11-15-2013",
+      "size": 10497556480,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA11065.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_c05dbf8e8ac05971e50b3885873fea4c/Tooth%20and%20Tail%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.71%5D.pkg": {
+      "title_id": "CUSA07917",
+      "region": "EUR",
+      "name": "Tooth and Tail",
+      "version": "01.71",
+      "release": "11-15-2013",
+      "size": 429457408,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA07917.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_a6e2b968f52e309268ba98292f300c3c/Thief%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.02%5D.pkg": {
+      "title_id": "CUSA00252",
+      "region": "USA",
+      "name": "Thief",
+      "version": "01.02",
+      "release": "11-15-2013",
+      "size": 19240648704,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00252.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_f6460eaf02c67f52f125624a9861b09a/The%20Talos%20Principle%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.01%5D.pkg": {
+      "title_id": "CUSA01256",
+      "region": "EUR",
+      "name": "The Talos Principle",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 4788846592,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01256.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_482021066f44a47aea4655733c157999/The%20Occupation%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.08%5D.pkg": {
+      "title_id": "CUSA13141",
+      "region": "EUR",
+      "name": "The Occupation",
+      "version": "01.08",
+      "release": "11-15-2013",
+      "size": 6587613184,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13141.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_abf875b98374b4c358daa1d95cca80cf/Teenage%20Mutant%20Ninja%20Turtles%20Shredder%27s%20Revenge%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.10%5D.pkg": {
+      "title_id": "CUSA30991",
+      "region": "USA",
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "version": "01.10",
+      "release": "11-15-2013",
+      "size": 803274752,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA30991.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_847fa6040726bb03e7f9a5e9d7c2b762/Tearaway%20Unfolded%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
+      "title_id": "CUSA00562",
+      "region": "EUR",
+      "name": "Tearaway™ Unfolded",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 6738477056,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00562.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_b93cfd1d8325db8ac81aa66e7aa45063/Tales%20from%20the%20Borderlands%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.07%5D.pkg": {
+      "title_id": "CUSA00870",
+      "region": "USA",
+      "name": "Tales from the Borderlands",
+      "version": "01.07",
+      "release": "11-15-2013",
+      "size": 9244311552,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00870.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_0c8974431d8f0b9c5eeb69044364aaa1/Taiko%20No%20Tatsujin%20-%20Drum%20Session%20-%20%5BJP%5D%20%5BEN%5D%20%5B1.28%5D.pkg": {
+      "title_id": "CUSA07515",
+      "region": "JAP",
+      "name": "Taiko No Tatsujin – Drum Session",
+      "version": "01.28",
+      "release": "11-15-2013",
+      "size": 1552482304,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA07515.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_a3e48e1e98bc42ed64f894d75f4bbcb6/ROLLERDROME%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
+      "title_id": "CUSA34254",
+      "region": "EUR",
+      "name": "ROLLERDROME",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 1287585792,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA34254.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_51a7eddfd9f056f996046968cb71ee24/RiME%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.00%5D.pkg": {
+      "title_id": "CUSA06360",
+      "region": "EUR",
+      "name": "RiME",
+      "version": "01.00",
+      "release": "11-15-2013",
+      "size": 4224319488,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06360.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_ae1dd3c83709c87de136ba79f934017e/Rez%20Infinite%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.06%5D.pkg": {
+      "title_id": "CUSA05868",
+      "region": "USA",
+      "name": "Rez Infinite",
+      "version": "01.06",
+      "release": "11-15-2013",
+      "size": 478740480,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA05868.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_55af0f6e943eb1a28d23c60e602c1e9e/Revenge%20of%20the%20Savage%20Planet%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
+      "title_id": "CUSA52222",
+      "region": "USA",
+      "name": "Revenge of the Savage Planet",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 6329401344,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA52222.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_3a198fc6ee6ac744e3d01f5cfefe17e8/Return%20of%20the%20Obra%20Dinn%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.01%5D.pkg": {
+      "title_id": "CUSA16799",
+      "region": "EUR",
+      "name": "Return of the Obra Dinn",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 911343616,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA16799.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_29def8b7e03b2e71c8a55ab65dbec230/Resident%20Evil%20Origins%20Collection%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.01%5D.pkg": {
+      "title_id": "CUSA03178",
+      "region": "USA",
+      "name": "Resident Evil Origins Collection",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 21456420864,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03178.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_5abdf40d7053382fd468bec1813f2ffd/Redout%202%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.06%5D.pkg": {
+      "title_id": "CUSA31411",
+      "region": "USA",
+      "name": "Redout 2",
+      "version": "01.06",
+      "release": "11-15-2013",
+      "size": 10670440448,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA31411.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_52beac9aba260da1fe003b803e63369c/Red%20Dead%20Redemption%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
+      "title_id": "CUSA36843",
+      "region": "EUR",
+      "name": "Red Dead Redemption",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 9692643328,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA36843.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_8a9c5c894986b3130e89c5fe2274eb97/Rayman%20Legends%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.00%5D.pkg": {
+      "title_id": "CUSA00031",
+      "region": "EUR",
+      "name": "Rayman® Legends",
+      "version": "01.00",
+      "release": "11-15-2013",
+      "size": 8298102784,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA00031.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_ce753b0b9938ba18451570af50c41551/Ravenswatch%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.03%5D.pkg": {
+      "title_id": "CUSA46987",
+      "region": "EUR",
+      "name": "Ravenswatch",
+      "version": "01.03",
+      "release": "11-15-2013",
+      "size": 1737031680,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA46987.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_c48e10de5206a2bcfd5b64cc015c2c3f/Rain%20World%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.12%5D.pkg": {
+      "title_id": "CUSA04196",
+      "region": "USA",
+      "name": "Rain World",
+      "version": "01.12",
+      "release": "11-15-2013",
+      "size": 4174774272,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA04196.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_75d81f2989dfff8d276b897bc0cdfa73/Rabbids%20Party%20of%20Legends%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.01%5D.pkg": {
+      "title_id": "CUSA27236",
+      "region": "EUR",
+      "name": "Rabbids Party of Legends",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 4746575872,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA27236.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/c2_4496ff059894f94a7b52f36748de1433/Divinity%20Original%20Sin%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.08%5D.pkg": {
+      "title_id": "CUSA02762",
+      "region": "EUR",
+      "name": "Divinity: Original Sin",
+      "version": "01.08",
+      "release": "11-15-2013",
+      "size": 8355905536,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02762.png",
+      "download_source": "deepstorage"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/INSIDE-PS4.pkg": {
+      "title_id": "CUSA02754",
+      "region": "EUR",
+      "name": "INSIDE",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 1181286400,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA02754.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Injustice-2-PS4.pkg": {
+      "title_id": "CUSA10688",
+      "region": "EUR",
+      "name": "Injustice 2",
+      "version": "01.04",
+      "release": "11-15-2013",
+      "size": 27393654784,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA10688.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Inscryption-PS4.pkg": {
+      "title_id": "CUSA32884",
+      "region": "EUR",
+      "name": "Inscryption",
+      "version": "01.02",
+      "release": "11-15-2013",
+      "size": 2387148800,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA32884.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Inside-My-Radio-PS4.pkg": {
+      "title_id": "CUSA03871",
+      "region": "USA",
+      "name": "Inside My Radio",
+      "version": "01.00",
+      "release": "11-15-2013",
+      "size": 961937408,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03871.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/It-Takes-Two-PS4.pkg": {
+      "title_id": "CUSA16746",
+      "region": "EUR",
+      "name": "It Takes Two",
+      "version": "01.03",
+      "release": "11-15-2013",
+      "size": 36243636224,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA16746.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Stardew-Valley-PS4.pkg": {
+      "title_id": "CUSA06840",
+      "region": "USA",
+      "name": "Stardew Valley",
+      "version": "01.62",
+      "release": "11-15-2013",
+      "size": 358088704,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06840.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Street-Fighter-IV-PS4.pkg": {
+      "title_id": "CUSA01839",
+      "region": "EUR",
+      "name": "STREET FIGHTER IV",
+      "version": "01.07",
+      "release": "11-15-2013",
+      "size": 8547663872,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA01839.png",
+      "download_source": "huggingface"
+    },
+    "https://huggingface.co/datasets/Zer0G0ld/ps4z/resolve/main/Subnautica-PS4.pkg": {
+      "title_id": "CUSA13529",
+      "region": "USA",
+      "name": "Subnautica",
+      "version": "01.21",
+      "release": "11-15-2013",
+      "size": 2905407488,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA13529.png",
+      "download_source": "huggingface"
+    },
+    "https://share.deepstorage.dev/c2_b6d879f7b8c37a82ecabf262305e5f4c/RESIDENT%20EVIL%20REVELATIONS%20-%20%5BEU%5D%20%5BEN%5D%20%5B1.00%5D.pkg": {
+      "title_id": "CUSA06212",
+      "region": "EUR",
+      "name": "RESIDENT EVIL REVELATIONS",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 16283336704,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA06212.png",
+      "download_source": "deepstorage"
+    },
+    "https://share.deepstorage.dev/48ae9c0d3b6176cd05c0479f9c539d0c/Attack%20on%20Titan%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.00%5D.pkg": {
+      "title_id": "CUSA03804",
+      "region": "USA",
+      "name": "Attack on Titan",
+      "version": "01.01",
+      "release": "11-15-2013",
+      "size": 13694533632,
+      "min_fw": "9.00",
+      "cover_url": "https://dn710101.ca.archive.org/0/items/ps4-fpkg-collection-english-icons/CUSA03804.png",
       "download_source": "deepstorage"
     }
   }
